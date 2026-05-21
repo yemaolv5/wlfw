@@ -1,0 +1,6 @@
+{
+  "name": "为老服务小钥匙",
+  "description": "社区智慧养老线上服务平台，整合老人数字档案、‘窗帘行动’智能关爱系统、茶话会活动运营、智能手机教学、邻里互助、一键应急叫助及后台数据大屏等功能，提供老人端、子女端、社区/物业端一体化的智慧康养服务。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
